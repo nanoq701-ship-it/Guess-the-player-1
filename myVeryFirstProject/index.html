@@ -1,0 +1,55 @@
+<!doctype html>
+
+<html>
+  <head>
+    <!-- <img class="background" src="imgs/menu-ui.jpg" /> -->
+    <title>🔍 Guess The Player</title>
+    <link href="style.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body class="body-menu">
+    <div id="menu-section">
+      <h1 class="game-name">GUESS THE PLAYER</h1>
+
+      <button class="btn-play">PLAY</button>
+      <div id="dif-buttons">
+        <button class="dif-btn">EASY</button>
+        <button class="dif-btn">NORMAL</button>
+        <button class="dif-btn">HARD</button>
+      </div>
+    </div>
+  </body>
+  <body class="body-game">
+    <div id="game-section">
+      <h1></h1>
+      <!-- <p>Ask me anything about the secret player!</p> -->
+      <p class="rm-quastion">Quastions : <span class="nb-quastins">10</span></p>
+      <p class="rm-guess">guess : <span class="nb-guess">3</span></p>
+      <dev class="correct-contener"></dev>
+      <p class="correct"></p>
+      <p class="correct-club"></p>
+      <p class="correct-nat"></p>
+      <p class="correct-spPotions"></p>
+      <p class="correct-potion"></p>
+      <button class="btn-question">nationality</button>
+      <button class="btn-question">league</button>
+      <button class="btn-question">club</button>
+      <button class="btn-question">position</button>
+      <button class="btn-question">specificPosition</button>
+      <div id="options-container"></div>
+      <div class="Answer-correct"></div>
+      <div class="Answer-incorrect"></div>
+      <input type="text" class="player-input" />
+      <div class="suggestions"></div>
+      <button id="btn-guess">Take a guess</button>
+      <p class="Answer">?</p>
+      <h2></h2>
+
+      <p id="winner-losser"></p>
+
+      <script type="module" src="script.js"></script>
+      <!-- <script src="database.js"></script> -->
+    </div>
+  </body>
+</html>
